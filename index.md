@@ -5,17 +5,17 @@ title: Startseite
 
 # Hallo, ich bin Niklas
 
-Ph.D. student @ TrustHLT an der Ruhr-Uni Bochum.
+Doktorand @ [TrustHLT](https://informatik.rub.de/trusthlt/) an der Ruhr-Uni Bochum.
 
 ## Über mich
 
 - 2023 Informatik B.Sc. @ TU Darmstadt
-- 2026 Informatik M.Sc. @ Tu Darmstadt
+- 2026 Informatik M.Sc. @ TU Darmstadt
 
 ## Projekte
 
 ### [OPL Scout](/opl-scout/)
-Datenanalysetool für die Valorant Uniliga
+Datenanalysetool für die Valorant-Uniliga
 
 ## Kontakt
 
